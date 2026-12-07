@@ -6,7 +6,7 @@
 
 Five rules everyone trades · a century of US stocks, dead ones included · one definition of "faded" · one chart each
 
-[![Tests](https://github.com/OWNER/half-life/actions/workflows/tests.yml/badge.svg)](https://github.com/OWNER/half-life/actions/workflows/tests.yml)
+[![Tests](https://github.com/gnaneshwar17/half-life/actions/workflows/tests.yml/badge.svg)](https://github.com/gnaneshwar17/half-life/actions/workflows/tests.yml)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Evidence, not advice](https://img.shields.io/badge/evidence-not%20advice-lightgrey.svg)](#disclaimer)
@@ -42,7 +42,7 @@ Synthetic demonstration (pipeline only): [`results/synthetic/RESULTS.md`](result
 ## Quick start
 
 ```bash
-git clone https://github.com/OWNER/half-life && cd half-life
+git clone https://github.com/gnaneshwar17/half-life && cd half-life
 pip install -e ".[dev]"
 pytest                                   # 16 tests: engine, fade definition, and a leak test on every rule
 
@@ -108,7 +108,7 @@ If this repository is useful in your work, please cite it and the catalogue the 
   author = {Umapathy, Gnaneshwar},
   title  = {half-life: when did the simple stock-trading rules stop working?},
   year   = {2026},
-  url    = {https://github.com/OWNER/half-life}
+  url    = {https://github.com/gnaneshwar17/half-life}
 }
 @article{kakushadze2018,
   author  = {Kakushadze, Zura and Serur, Juan Andr{\'e}s},
