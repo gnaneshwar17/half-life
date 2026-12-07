@@ -1,0 +1,11 @@
+data_cache/
+results/free/
+results/wrds/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+.env

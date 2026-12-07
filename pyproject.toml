@@ -1,0 +1,26 @@
+[project]
+name = "halflife"
+version = "0.1.0"
+description = "When did the simple stock-trading rules stop working? Five rules, a century of US stocks, dead ones included."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["pandas>=2.0", "numpy>=1.24", "matplotlib>=3.7"]
+
+[project.optional-dependencies]
+free = ["yfinance>=0.2"]
+wrds = ["wrds>=3.1", "pyarrow>=14"]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+halflife = "halflife.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["halflife*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

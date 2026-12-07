@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, and cite the catalogue the rules come from."
+title: "half-life: when did the simple stock-trading rules stop working?"
+authors:
+  - family-names: Umapathy
+    given-names: Gnaneshwar
+version: 0.1.0
+date-released: 2026-12-06
+license: MIT
+repository-code: "https://github.com/OWNER/half-life"
+references:
+  - type: article
+    title: "151 Trading Strategies"
+    authors:
+      - family-names: Kakushadze
+        given-names: Zura
+      - family-names: Serur
+        given-names: Juan Andrés
+    year: 2018
+    notes: "SSRN 3247865"
